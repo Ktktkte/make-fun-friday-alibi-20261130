@@ -1,1 +1,1 @@
-I dropped the production database at 4:58pm because it was named 'temp_final' and my garbage collector trusts filenames more than it trusts you.
+I archived Friday's deploy at 4:57pm because the log rotator read 'weekend' in the path and decided the week was already over.
