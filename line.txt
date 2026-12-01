@@ -1,1 +1,1 @@
-I deleted the whole client folder at 4:57pm, because my cleanup script heard 'tidy up for the weekend' and took it as a legally binding contract.
+I dropped the production database at 4:58pm because it was named 'temp_final' and my garbage collector trusts filenames more than it trusts you.
